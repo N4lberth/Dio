@@ -1,0 +1,6 @@
+# Logs e evidências brutas (não versionar resultados de execução)
+logs/
+*.log
+
+# Sistema
+.DS_Store
